@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram</title>
+    <style>
+ 
+
+ .container {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: repeat(8, 1fr);
+    gap: 8px;
+
+}
+    
+.a {
+    grid-column: span 2 / span 2;
+    grid-row: span 8 / span 8;
+    background-color: rgb(205, 152, 255);
+    height: 900px;
+}
+
+.b {
+    grid-column: span 7 / span 7;
+    grid-column-start: 3;
+    background-color: rgb(122, 133, 218);
+    height: 100px;
+    
+}
+
+.c {
+    grid-column: span 3 / span 3;
+    grid-row: span 8 / span 8;
+    grid-column-start: 10;
+    background-color: rgb(243, 167, 69);
+    height: 900px;
+    
+}
+
+.d {
+    grid-column: span 7 / span 7;
+    grid-row: span 7 / span 7;
+    grid-column-start: 3;
+    grid-row-start: 2;
+    background-color: rgb(250, 143, 236);
+    height: 790px;
+    
+}
+@media (max-width:768px ){
+    .container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 8px;
+}
+    .a {
+    grid-column: span 5 / span 5;
+    grid-column-start: 1;
+    grid-row-start: 5;
+    height: 50px;
+    
+}
+
+.b {
+    grid-column: span 5 / span 5;
+    grid-column-start: 1;
+    grid-row-start: 1;
+    height: 100%;
+}
+
+.c {
+    grid-column: span 5 / span 5;
+    grid-row: span 3 / span 3;
+    grid-column-start: 1;
+    grid-row-start: 2;
+    height: 0px;
+}
+.d {
+    grid-column: span 5 / span 5;
+    grid-row: span 3 / span 3;
+    grid-column-start: 1;
+    grid-row-start: 2;
+    height: 800px;
+}
+
+     </style>
+   
+</head>
+
+<body>
+    
+<div class="container">
+    <div class="a">a</div>
+    <div class="b">b</div>
+    <div class="c">c</div>
+    <div class="d">d</div>
+</div>
+</div>
+    
+</body>
+</html>
